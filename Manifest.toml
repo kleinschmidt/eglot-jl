@@ -1,8 +1,8 @@
 # This file is machine-generated - editing it directly is not advised
 
-julia_version = "1.12.5"
+julia_version = "1.12.6"
 manifest_format = "2.0"
-project_hash = "ff09830e2ba420a1eab014f9d71d993e37cc1293"
+project_hash = "eec5b636f70a31347984eea87ca0e5b026c3f866"
 
 [[deps.ArgTools]]
 uuid = "0dad84c5-d112-42e6-8d28-ef12dabb789f"
@@ -28,9 +28,10 @@ uuid = "00ebfdb7-1f24-5e51-bd34-a7502290713f"
 version = "3.4.3"
 
 [[deps.CancellationTokens]]
-git-tree-sha1 = "eacd96906188a977d9cd4b00c48552cdd46e5f47"
+deps = ["Sockets"]
+git-tree-sha1 = "1e61b0c7d5e2f96ea1324360694ee8462ef72457"
 uuid = "2e8d271d-f2e2-407b-a864-17eb2156783e"
-version = "1.0.0"
+version = "1.2.1"
 
 [[deps.CommonMark]]
 deps = ["Crayons", "PrecompileTools"]
@@ -104,10 +105,10 @@ uuid = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
 version = "0.21.4"
 
 [[deps.JSONRPC]]
-deps = ["CancellationTokens", "JSON", "UUIDs"]
-git-tree-sha1 = "bf7422b4a8e1fe7d9af9379acf984a409f7a9bcf"
+deps = ["CancellationTokens", "JSON", "Sockets", "UUIDs"]
+git-tree-sha1 = "e90c5c29054b8f013aaee04327bc7e7dd9fd334a"
 uuid = "b9b8584e-8fd3-41f9-ad0c-7255d428e418"
-version = "2.0.1"
+version = "2.1.0"
 
 [[deps.JuliaFormatter]]
 deps = ["CSTParser", "CommonMark", "DataStructures", "Glob", "PrecompileTools", "TOML", "Tokenize"]
@@ -127,17 +128,15 @@ version = "1.12.0"
 
 [[deps.JuliaWorkspaces]]
 deps = ["AutoHashEquals", "CancellationTokens", "JuliaSyntax", "Pkg", "Salsa", "TestItemDetection", "UUIDs"]
-git-tree-sha1 = "03537e805c9277ae7a486d160bac8d9dfea06ab4"
+git-tree-sha1 = "40f48faab28958e4808f9e21ac60c038091185d2"
 uuid = "e554591c-7f10-434f-9f27-2097f62a04fd"
-version = "7.0.0"
+version = "7.0.1"
 
 [[deps.LanguageServer]]
 deps = ["CSTParser", "Dates", "JSON", "JSONRPC", "JuliaFormatter", "JuliaWorkspaces", "Logging", "Markdown", "Pkg", "PrecompileTools", "REPL", "StaticLint", "SymbolServer", "Tokenize", "URIs", "UUIDs"]
-git-tree-sha1 = "896b63cf1c546733c36731f773665184db848b33"
-repo-rev = "main"
-repo-url = "https://github.com/julia-vscode/LanguageServer.jl.git"
+git-tree-sha1 = "9403135535f01b73255fc1cb867c3bcff96a7b15"
 uuid = "2b0e0bc5-e4fd-59b4-8912-456d1b03d8d7"
-version = "5.0.0-DEV"
+version = "5.0.0"
 
 [[deps.LibCURL]]
 deps = ["LibCURL_jll", "MozillaCACerts_jll"]
@@ -266,11 +265,9 @@ version = "1.11.0"
 
 [[deps.StaticLint]]
 deps = ["CSTParser", "Serialization", "SymbolServer"]
-git-tree-sha1 = "b21622e15b22dde0add740e381bf40467690949f"
-repo-rev = "master"
-repo-url = "https://github.com/julia-vscode/StaticLint.jl.git"
+git-tree-sha1 = "7c2c4e8f8ea196a59a76530c8abf85a8a04405d6"
 uuid = "b3cc710f-9c33-5bdb-a03d-a94903873e97"
-version = "8.2.3-DEV"
+version = "9.0.0"
 
 [[deps.StyledStrings]]
 uuid = "f489334b-da3d-4c2e-b8f0-e476e12c162b"
@@ -278,11 +275,9 @@ version = "1.11.0"
 
 [[deps.SymbolServer]]
 deps = ["InteractiveUtils", "LibGit2", "Markdown", "Pkg", "REPL", "SHA", "Serialization", "Sockets", "UUIDs"]
-git-tree-sha1 = "85272c24556953d65435bf50708289c57a6a0ba1"
-repo-rev = "master"
-repo-url = "https://github.com/julia-vscode/SymbolServer.jl.git"
+git-tree-sha1 = "066b39188525a9a3fa3abd201283b6004f81c443"
 uuid = "cf896787-08d5-524d-9de7-132aaa0cb996"
-version = "8.0.1-DEV"
+version = "8.0.1"
 
 [[deps.TOML]]
 deps = ["Dates"]
